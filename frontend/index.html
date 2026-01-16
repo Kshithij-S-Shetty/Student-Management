@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Student Management System</h1>
+
+        <div class="form">
+        <input type="text" id="name" placeholder="Student Name"><br>
+        <input type="text" id="roll" placeholder="Roll Number"><br>
+        <input type="text" id="course" placeholder="Course"><br>
+
+        <button id="addStudent">Add Student</button>
+    </div>
+
+    <h2 class="section-title">Student Details</h2>
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Roll No</th>
+                    <th>Course</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="studentTable">
+                <!-- students will appear here -->
+            </tbody>
+            
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
